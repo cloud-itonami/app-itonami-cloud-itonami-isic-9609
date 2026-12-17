@@ -1,6 +1,6 @@
-export { BackgroundScreening } from './objects/BackgroundScreening.js';
-export { GovernanceLedgerEntry } from './objects/GovernanceLedgerEntry.js';
-export { IntakeRecord } from './objects/IntakeRecord.js';
-export { OperatorProfile } from './objects/OperatorProfile.js';
-export { ReferralRecord } from './objects/ReferralRecord.js';
-export { RegulatoryAssessment } from './objects/RegulatoryAssessment.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isic9609ConceptNode } from './objects/Isic9609ConceptNode.js';
+export { Isic9609CrosswalkEdge } from './objects/Isic9609CrosswalkEdge.js';
+export { Isic9609Receipt } from './objects/Isic9609Receipt.js';
+export { Isic9609SchemeEntry } from './objects/Isic9609SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
